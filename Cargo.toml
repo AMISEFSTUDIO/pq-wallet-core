@@ -1,0 +1,25 @@
+[package]
+name = "pq-wallet-core"
+version = "0.1.0"
+edition = "2021"
+authors = ["AMISEF <amisef.studio@gmail.com>"]
+license = "MIT"
+description = "Post-Quantum Hybrid HD Wallet, Quantum-Safe Address Engine & Multi-Sig Transaction Signer in Rust (ML-DSA-65 + Ed25519, BLAKE3, HKDF-SHA512)"
+repository = "https://github.com/AMISEF/pq-wallet-core"
+keywords = ["post-quantum", "cryptocurrency", "wallet", "ml-dsa", "multisig"]
+categories = ["cryptography", "cryptography::cryptocurrencies"]
+
+[dependencies]
+anyhow = "1.0"
+base64 = "0.22"
+blake3 = "1.5"
+clap = { version = "4.5", features = ["derive"] }
+ed25519-dalek = { version = "2.1", features = ["rand_core"] }
+fips204 = "0.5"
+hex = "0.4"
+hkdf = "0.12"
+rand = "0.8"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+zeroize = { version = "1.8", features = ["derive"] }
